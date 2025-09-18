@@ -1,1 +1,1 @@
-# django-team-blog.
+# django-team-blog2
